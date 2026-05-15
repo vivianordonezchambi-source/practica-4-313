@@ -1,0 +1,150 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#5c94fc;
+    text-align:center;
+}
+
+h1{
+    color:white;
+    margin-top:20px;
+    font-size:40px;
+    text-shadow:2px 2px 5px black;
+}
+
+
+.container{
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+    padding:20px;
+}
+
+
+
+.card{
+    width:250px;
+    min-height:350px;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    color:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+
+    transition:0.3s;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+}
+
+
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+
+
+.card img{
+    width:120px;
+    height:120px;
+
+    object-fit:contain;
+
+    display:block;
+
+    margin:auto;
+
+    margin-bottom:15px;
+}
+
+
+
+.card h2{
+    margin:10px 0;
+    font-size:28px;
+}
+
+.card p{
+    font-size:16px;
+    line-height:1.5;
+}
+
+/* Colores personajes */
+
+.mario{
+    background:#e52521;
+}
+
+.luigi{
+    background:#43b047;
+}
+
+.peach{
+    background:#ffb6d9;
+    color:black;
+}
+
+.bowser{
+    background:#ff9800;
+}
+
+.yoshi{
+    background:#2ecc71;
+}
+
+.toad{
+    background:#e74c3c;
+}
+
+.wario{
+    background:#f1c40f;
+    color:black;
+}
+
+.waluigi{
+    background:#8e44ad;
+}
+
+.daisy{
+    background:#ffb347;
+    color:black;
+}
+
+.dk{
+    background:#795548;
+}
+
+
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    h1{
+        font-size:30px;
+    }
+}
